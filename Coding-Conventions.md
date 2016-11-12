@@ -16,7 +16,7 @@ used for static functions that are used outside the library
 
 ## Variable Name Prefixes
 
-Add a prefix for every variable name depending on its scope.
+### Add a prefix for every variable name depending on its scope.
 
 _text - local 
 
