@@ -35,3 +35,9 @@ DoTheThing(); // static function
 /* */
 
 /** **/
+
+## Bracket Style
+
+## Include Order
+
+## Class Header and Definition Structure
