@@ -32,6 +32,6 @@ DoTheThing(); // static function
 
 //
 
-/**/
+/* */
 
-/****/
+/** **/
