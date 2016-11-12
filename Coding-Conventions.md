@@ -31,4 +31,5 @@ bText - block
 ## Function Naming
 
 doTheThing(); - member
+
 DoTheThing(); - static
