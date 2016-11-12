@@ -34,7 +34,7 @@ DoTheThing(); // static function
 
 /* */
 
-/** **/
+/** */
 
 ## Spacing
 
