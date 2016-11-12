@@ -4,7 +4,7 @@
 
 ### SU - SU_TRUE
 
-used for consts, statics, enums and the like
+used for (global) consts, statics, enums and the like
 
 ### Su - SuClass
 
@@ -25,8 +25,6 @@ fText - function parameters
 mText - member
 
 sText - static
-
-gText - global
 
 bText - block
 
