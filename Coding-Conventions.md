@@ -14,7 +14,7 @@ used for classes or structs
 
 used for static functions that are used outside the library
 
-## Variables Prefixes
+## Variables Prefixes depending on Scope
 
 _text - local 
 
