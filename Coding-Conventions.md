@@ -54,9 +54,7 @@ int x = (a + b) * x;
 ## Include Order
 
 1. C++ system or std library files
-
 2. Third party library files
-
 3. Our project files
 
 ## Class Header and Definition Structure
