@@ -1,5 +1,3 @@
-# Naming Conventions
-
 ## SU Prefix 
 
 SU_EXAMPLE - used for (global) consts, statics, enums and the like
