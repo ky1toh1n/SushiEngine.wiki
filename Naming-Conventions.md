@@ -1,6 +1,6 @@
 # Naming Conventions
 
-## Objects
+## SU Prefix 
 
 ### SU - SU_TRUE
 
@@ -12,13 +12,18 @@ used for classes or structs
 
 ### su - suFunc
 
-used for functions
+used for static functions that are used outside the library
 
 ## Variables Prefixes
 
 lText - local 
+
 fText - function parameters 
+
 mText - member
+
 sText - static
+
 gText - global
-bText block
+
+bText - block
