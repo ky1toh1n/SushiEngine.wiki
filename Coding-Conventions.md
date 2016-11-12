@@ -2,17 +2,11 @@
 
 ## SU Prefix 
 
-### SU - SU_TRUE
+### SU - used for (global) consts, statics, enums and the like
 
-used for (global) consts, statics, enums and the like
+### Su - used for classes or structs
 
-### Su - SuClass
-
-used for classes or structs
-
-### su - suFunc
-
-used for static functions that are used outside the library
+### su - used for static functions that are used outside the library
 
 ## Variable Name Prefixes
 
