@@ -28,13 +28,14 @@ DoTheThing(); // static function
 
 ## Comment Style
 
-///
+// - Used before variables, or to clarify code statements.
 
-//
+/// - Used when shit's about to go down.
 
-/* */
+/* */ - Used to create line break/section dividers, or for a long code explanation where // is insufficient.
 
-/** */
+/** */ - Used before functions, classes.
+
 
 ## Spacing
 
