@@ -30,6 +30,6 @@ bText - block
 
 ## Function Naming
 
-doTheThing(); - member
+doTheThing(); // member function
 
-DoTheThing(); - static
+DoTheThing(); // static function
