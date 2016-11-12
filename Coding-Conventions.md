@@ -2,11 +2,11 @@
 
 ## SU Prefix 
 
-SU - used for (global) consts, statics, enums and the like
+SU_EXAMPLE - used for (global) consts, statics, enums and the like
 
-Su - used for classes or structs
+SuExample - used for classes or structs
 
-su - used for static functions that are used outside the library
+suExample - used for static functions that are used outside the library
 
 ## Variable Name Prefixes
 
