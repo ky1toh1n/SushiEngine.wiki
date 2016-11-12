@@ -38,6 +38,8 @@ DoTheThing(); // static function
 
 ## Bracket Style
 
+[Allman's Style](https://en.wikipedia.org/wiki/Indent_style#Allman_style)
+
 ## Include Order
 
 ## Class Header and Definition Structure
