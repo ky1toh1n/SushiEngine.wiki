@@ -60,3 +60,11 @@ int x = (a + b) * x;
 3. Our project files
 
 ## Class Header and Definition Structure
+
+Access Modifier Order:
+
++ Public
++ Protected
++ Private
+
+Variables/fields should be declared before functions.
