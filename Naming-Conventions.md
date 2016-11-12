@@ -27,3 +27,8 @@ sText - static
 gText - global
 
 bText - block
+
+## Function Naming
+
+doTheThing(); - member
+DoTheThing(); - static
