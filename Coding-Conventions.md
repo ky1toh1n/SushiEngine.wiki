@@ -53,10 +53,10 @@ int x = (a + b) * x;
 
 ## Include Order
 
-1 C++ system or std library files
+1. C++ system or std library files
 
-1 Third party library files
+2. Third party library files
 
-1 Our project files
+3. Our project files
 
 ## Class Header and Definition Structure
