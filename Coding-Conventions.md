@@ -38,11 +38,11 @@ DoTheThing(); // static function
 
 ## Spacing
 
-//Function definitions
+###Function definitions
 
-int doTheThing(int x, int y, int z)
+int doTheThing(int x, int y, int z)  
 
-//Equations/Other
+###Equations/Other
 
 int x = (a + b) * x;
 
