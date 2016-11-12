@@ -25,3 +25,5 @@ bText - block
 doTheThing(); // member function
 
 DoTheThing(); // static function
+
+## Comment Style
