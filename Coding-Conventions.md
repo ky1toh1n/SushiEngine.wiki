@@ -14,7 +14,7 @@ used for classes or structs
 
 used for static functions that are used outside the library
 
-## Variable name Prefixes
+## Variable Name Prefixes
 
 Add a prefix for every variable name depending on its scope.
 
@@ -30,7 +30,7 @@ gText - global
 
 bText - block
 
-## Function Naming
+## Function Namings
 
 doTheThing(); // member function
 
