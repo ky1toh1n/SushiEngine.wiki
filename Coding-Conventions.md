@@ -61,8 +61,10 @@ int x = (a + b) * x;
 
 Access Modifier Order:
 
-+ Public
-+ Protected
-+ Private
+1. Public
+2. Protected
+3. Private
 
-Variables/fields should be declared before functions.
+Variables should be declared before functions.
+
+In the .cpp file, functions follow the same order they were defined in the header.
