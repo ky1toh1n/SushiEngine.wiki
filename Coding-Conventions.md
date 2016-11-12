@@ -39,9 +39,11 @@ DoTheThing(); // static function
 ## Spacing
 
 //Function definitions
+
 int doTheThing(int x, int y, int z)
 
 //Equations/Other
+
 int x = (a + b) * x;
 
 ## Bracket Style
