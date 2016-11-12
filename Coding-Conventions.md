@@ -36,6 +36,14 @@ DoTheThing(); // static function
 
 /** **/
 
+## Spacing
+
+//Function definitions
+int doTheThing(int x, int y, int z)
+
+//Equations/Other
+int x = (a + b) * x;
+
 ## Bracket Style
 
 [Allman's Style](https://en.wikipedia.org/wiki/Indent_style#Allman_style)
