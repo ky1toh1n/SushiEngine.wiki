@@ -20,7 +20,7 @@ sText - static
 
 bText - block
 
-## Function Namings
+## Function Names
 
 doTheThing(); // member function
 
