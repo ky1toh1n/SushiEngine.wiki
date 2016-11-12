@@ -16,7 +16,7 @@ used for static functions that are used outside the library
 
 ## Variables Prefixes
 
-lText - local 
+_Text - local 
 
 fText - function parameters 
 
