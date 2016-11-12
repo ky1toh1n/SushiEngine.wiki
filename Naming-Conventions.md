@@ -16,8 +16,9 @@ used for functions
 
 ## Variables Prefixes
 
-### _ - _local
-
-local variables should be prefixed with _
-
-### _ - _f
+lText - local 
+fText - function parameters 
+mText - member
+sText - static
+gText - global
+bText block
