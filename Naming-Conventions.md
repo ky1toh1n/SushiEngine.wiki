@@ -1,12 +1,12 @@
-## SU - SU_TRUE
+### SU - SU_TRUE
 
 used for consts, statics, enums and the like
 
-## Su - SuClass
+### Su - SuClass
 
 used for classes or structs
 
-## su - suFunc
+### su - suFunc
 
 used for functions
 
