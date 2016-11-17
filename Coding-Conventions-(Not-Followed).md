@@ -4,15 +4,13 @@ SU_EXAMPLE - used for (global) consts, statics, enums and the like
 
 SuExample - used for classes or structs
 
-suExample - used for static functions that are used outside the library
-
 ## Variable Name Prefixes
 
 *Add a prefix for every variable name depending on its scope.
 
-_text - local 
+text - local
 
-pText - function parameters 
+_text - function parameters 
 
 mText - member
 
