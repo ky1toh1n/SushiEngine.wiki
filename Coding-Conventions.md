@@ -12,7 +12,7 @@ suExample - used for static functions that are used outside the library
 
 _text - local 
 
-fText - function parameters 
+pText - function parameters 
 
 mText - member
 
