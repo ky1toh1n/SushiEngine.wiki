@@ -64,8 +64,8 @@ Access Modifier Order:
 
 Variables/Function/Constructor Order:
 
-1. Constructor/Destructor
-2. Instance variables
+1. Instance variables
+2. Constructor/Destructor
 3. Instance functions
 4. Static variables
 5. Static functions
