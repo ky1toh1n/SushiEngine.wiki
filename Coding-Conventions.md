@@ -62,6 +62,10 @@ Access Modifier Order:
 2. Protected
 3. Private
 
-Variables should be declared before functions.
+Variables/Function/Constructor Order:
 
-Instance variables/functions should be declared before static variables/functions.
+1. Constructor/Destructor
+2. Instance variables
+3. Instance functions
+4. Static variables
+5. Static functions
