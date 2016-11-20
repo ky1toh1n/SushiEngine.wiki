@@ -64,4 +64,6 @@ Access Modifier Order:
 
 Variables should be declared before functions.
 
+Instance variables/functions should be declared before static variables/functions.
+
 In the .cpp file, functions follow the same order they were defined in the header.
