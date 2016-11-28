@@ -10,7 +10,7 @@ SuExample - used for classes or structs
 
 text - local
 
-_text - function parameters 
+pText - function parameters 
 
 mText - member
 
